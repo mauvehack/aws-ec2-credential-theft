@@ -1,0 +1,63 @@
+# --- Operating System Files ---
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Python (Attack Scripts/Lambda) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- AWS & Security (CRITICAL) ---
+# Never commit credentials or config files
+.aws/
+aws_config.ini
+credentials
+secrets.json
+.env
+.env.local
+token.json
+session_token.txt
+
+# --- Infrastructure as Code (Terraform) ---
+# If you use Terraform for the 'infrastructure' folder
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# --- Logs & Databases ---
+*.log
+*.sqlite
+
+# --- IDE Settings ---
+.vscode/
+.idea/
+*.swp
